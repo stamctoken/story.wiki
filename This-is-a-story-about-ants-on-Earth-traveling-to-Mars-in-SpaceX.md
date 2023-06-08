@@ -1,5 +1,4 @@
-![<a href="https://ibb.co/h8wg1RD"><img src="https://i.ibb.co/ThdwqBm/DALL-E-2023-06-05-02-48-22-3-D-rendering-of-a-cute-smiling-ant-on-a-bright-blue-space-background-dig.png" alt="DALL-E-2023-06-05-02-48-22-3-D-rendering-of-a-cute-smiling-ant-on-a-bright-blue-space-background-dig" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload pic</a><br />](https://ibb.co/h8wg1RD)
-Once upon a time, there were a group of ants living happily on Earth. 
+![](https://ibb.co/h8wg1RD)Once upon a time, there were a group of ants living happily on Earth. 
 They had always been content with their small but joyful lives, bustling about their ant hills and exploring the wonders of nature. 
 Little did they know that their lives were about to take an extraordinary turn.
 
